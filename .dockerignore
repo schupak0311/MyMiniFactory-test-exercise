@@ -12,3 +12,9 @@ coverage
 *.log
 dist
 build
+
+integration-tests
+src/**/__tests__
+**/*.spec.ts
+**/*.test.ts
+jest.config.js

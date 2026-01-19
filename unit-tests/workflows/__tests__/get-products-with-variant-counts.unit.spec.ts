@@ -1,5 +1,5 @@
 import { createMedusaContainer } from "@medusajs/framework/utils";
-import getProductsWithVariantCountsWorkflow from "../get-products-with-variant-counts";
+import getProductsWithVariantCountsWorkflow from "../../../src/workflows/get-products-with-variant-counts";
 
 jest.setTimeout(30 * 1000);
 
