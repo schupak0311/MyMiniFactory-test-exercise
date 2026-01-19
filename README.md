@@ -14,6 +14,15 @@ Visit the [Docs](https://docs.medusajs.com/learn/installation#get-started) to le
 
 A custom endpoint that returns the total number of products and a list of all products with variant counts.
 
+### Files Created
+
+| File | Description |
+|------|-------------|
+| `src/workflows/get-products-with-variant-counts.ts` | Workflow with pagination logic |
+| `src/api/products-summary/route.ts` | API route with Zod validation |
+| `unit-tests/workflows/__tests__/get-products-with-variant-counts.unit.spec.ts` | Unit tests |
+| `integration-tests/http/products-summary.spec.ts` | Integration tests |
+
 ### Starting the Project
 
 ```bash
