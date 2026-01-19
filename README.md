@@ -1,4 +1,4 @@
-# My Mini Factory test exercise
+# MyMiniFactory test exercise
 
 ## Compatibility
 
